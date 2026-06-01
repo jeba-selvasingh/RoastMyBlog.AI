@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/courtroomscene3d.tsx","./src/components/courtroomstage.tsx","./src/components/demomodebanner.tsx","./src/components/uploadscreen.tsx","./src/components/verdictreport.tsx","./src/hooks/usedebatestate.ts","./src/hooks/usewebsocket.ts","./src/types/debate.ts"],"version":"5.9.3"}
